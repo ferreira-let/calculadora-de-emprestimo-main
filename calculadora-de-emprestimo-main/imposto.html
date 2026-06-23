@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Empréstimo com Juros Simples</title>
+
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@2.1.0/build/pure-min.css"
+        integrity="sha384-yHIFVG6ClnONEA5yB5DJXfW2/KC173DIQrYoZMEtBvGzmf0PKiGyNEqe9N6BNDBH" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <main>
+
+        <form class="pure-form pure-form-stacked">
+            <fieldset>
+
+                <legend class="titulo">
+                    Empréstimo com Juros Simples
+                </legend>
+
+                <label for="inContratante">Nome do Contratante</label>
+                <input type="text" id="inContratante" placeholder="Ex: João Silva">
+
+                <label for="inValor">Valor do Empréstimo</label>
+                <input type="number" id="inValor" step="0.1" placeholder="Ex: 1000">
+
+                <label for="inParcela">Número de parcelas</label>
+                <input type="number" id="inParcela" step="1" placeholder="Ex: 12">
+
+                <label for="inJuros">Taxa de Juros (%)</label>
+                <input type="number" id="inJuros" step="0.1" placeholder="Ex: 2.5">
+
+                <input type="button" value="Calcular" id="btnCalcular" class="pure-button pure-button-primary">
+
+            </fieldset>
+        </form>
+
+        <section class="tabela-container">
+
+            <table class="pure-table pure-table-bordered">
+
+                <thead>
+                    <tr>
+                        <th>Contratante</th>
+                        <th>Valor do Empréstimo</th>
+                        <th>Valor da Parcela</th>
+                        <th>Juros Total</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="imposto.js"></script>
+
+</body>
+
+</html>
